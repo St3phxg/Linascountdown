@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lina's School Countdown</title>
+
+  <!-- Panda Animation Script (dotlottie) -->
+  <script
+    src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js"
+    type="module"
+  ></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header>
+      <h1>Lina's Countdown to School</h1>
+      <div id="current-time">Loading time...</div>
+    </header>
+
+    <!-- Panda Animation -->
+    <div class="animation">
+      <dotlottie-wc
+        src="https://lottie.host/a6e76805-a063-45da-bb26-c6f7af73480b/jXKF4hcw5y.lottie"
+        style="width: 300px;height: 300px"
+        speed="1"
+        autoplay
+        loop>
+      </dotlottie-wc>
+    </div>
+
+    <!-- Countdown Timer -->
+    <section id="countdown">
+      <h2>Time Left:</h2>
+      <div id="timer">
+        <span id="days"></span>d
+        <span id="hours"></span>h
+        <span id="minutes"></span>m
+        <span id="seconds"></span>s
+      </div>
+    </section>
+
+    <!-- Mode Toggle -->
+    <footer>
+      <button id="mode-toggle">Toggle Dark/Light Mode</button>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

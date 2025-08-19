@@ -1,0 +1,96 @@
+/* 🎀 Import a poppin’ Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap');
+
+/* 🧁 Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Fredoka', sans-serif;
+  background-color: #fef6f9;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.app {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  max-width: 400px;
+  width: 90%;
+}
+
+/* 🎀 Header */
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ff4d6d;
+}
+
+#current-time {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* 🐼 Animation */
+.animation {
+  margin-bottom: 1.5rem;
+}
+
+/* ⏳ Countdown */
+#countdown h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+#timer {
+  font-size: 1.5rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+/* 🌗 Toggle Button */
+#mode-toggle {
+  padding: 0.5rem 1rem;
+  background-color: #ff4d6d;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#mode-toggle:hover {
+  background-color: #e03e5c;
+}
+
+/* 🌚 Dark mode */
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #eee;
+}
+
+body.dark-mode .app {
+  background-color: #2c2c2c;
+}
+
+body.dark-mode #mode-toggle {
+  background-color: #00c6ff;
+  color: #000;
+}
+
+body.dark-mode #mode-toggle:hover {
+  background-color: #009ecc;
+}
